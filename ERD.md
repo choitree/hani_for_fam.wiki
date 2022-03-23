@@ -14,3 +14,6 @@
 
 ![](https://images.velog.io/images/choitree_/post/71c96220-32ed-46d5-869c-89cf0588b6eb/hani_2.png)
 테이블을 합치고, is_buy값을 줘서, 주문했으면 foreign키를 가지고오고 +로 무게를 계산하도록 한다.  
+
+![hani_3](https://user-images.githubusercontent.com/64007131/159698300-ec19ba5d-d8d3-4642-b0e4-6cf4c4bdcac3.png)
+동일하게 수입으로 들어온 경우도 join하지 않고, 침/약을 구분해서 페이징은 따로 두되 테이블은 1개로 관리한다.

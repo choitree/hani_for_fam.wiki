@@ -1,3 +1,4 @@
+03.22
 ![hani_1](https://user-images.githubusercontent.com/64007131/159541847-1d25650d-d4e6-4438-8cc5-2e399381d07a.png)
 
 
@@ -15,5 +16,10 @@
 ![](https://images.velog.io/images/choitree_/post/71c96220-32ed-46d5-869c-89cf0588b6eb/hani_2.png)
 테이블을 합치고, is_buy값을 줘서, 주문했으면 foreign키를 가지고오고 +로 무게를 계산하도록 한다.  
 
+03.23
 ![hani_3](https://user-images.githubusercontent.com/64007131/159698300-ec19ba5d-d8d3-4642-b0e4-6cf4c4bdcac3.png)
 동일하게 수입으로 들어온 경우도 join하지 않고, 침/약을 구분해서 페이징은 따로 두되 테이블은 1개로 관리한다.
+
+03.25
+vendor 테이블에 매니저 컬럼을 추가했다. 
+이론적으로는 테이블을 추가해서 매핑해줘야하지만, 구조적으로 회사당 1명의 매니저와만 컨텍하기 때문에 컬럼으로 충분한 상황이다.

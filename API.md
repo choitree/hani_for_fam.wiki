@@ -1,0 +1,51 @@
+## 회원정보 CRUD
+
+- 회원등록 (/patient/)
+- 회원정보 보기 (/patient/회원id)
+- 회원정보 수정 (/patient/회원id)
+- 회원정보 삭제 (/patient/회원id)
+---
+
+## 매출 CRUD
+
+- 매출 등록 (/income/)
+- 매출 보기 
+  - 일별 (/income/day/해당날짜)
+  - 월별 (/income/month/해당월)
+  - 년별 (/income/year/해당년)
+- 매출 수정 (/income/day/해당날짜)
+- 매출 삭제 (/income/day/해당날짜)
+
+---
+
+## 거래처 CRUD
+
+- 거래처 등록 (/vendor/)
+- 거래처 보기 
+  - 한개  (/vendor/거래처아이디)
+  - 전부  (/vendor/)
+- 거래처 수정 (/vendor/거래처아이디)
+- 거래처 삭제 (/vendor/거래처아이디)
+
+---
+
+## 매입 CURD
+
+- 매입 추가 (/outcome/)
+- 매입 보기
+  - 일별 (/outcome/day/해당날짜)
+  - 월별 (/outcome/month/해당월)
+  - 년별 (/outcome/year/해당년도)
+- 매입 수정 (/outcome/day/해당날짜)
+- 매입 삭제 (/outcome/day/해당날짜)
+
+---
+
+## 재고 CRUD
+
+- 재고 추가(/stock/)
+- 재고 보기
+  - 한 품목 (/stock/재고id)
+  - 전체 재고 (/stock/)
+- 재고 수정 (/stock/재고id)
+- 재고 삭제 (/stock/재고id)

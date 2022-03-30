@@ -1,6 +1,8 @@
 ## 환자정보 CRUD
 
 - 환자등록 (/patient/)
+  -> pId 중복 체크, 
+     lastVisit은 등록 날짜로 기본 설정, income에서 환자 재방문 시 lastVisit 변경
 - 환자정보 보기 (/patient/환자id)
 - 환자정보 이름으로 조회 (/patient/환자이름) - 복수 환자 확인 가능
 - 환자정보 수정 (/patient/환자id)

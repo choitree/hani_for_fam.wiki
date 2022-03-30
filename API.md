@@ -1,9 +1,10 @@
-## 회원정보 CRUD
+## 환자정보 CRUD
 
-- 회원등록 (/patient/)
-- 회원정보 보기 (/patient/회원id)
-- 회원정보 수정 (/patient/회원id)
-- 회원정보 삭제 (/patient/회원id)
+- 환자등록 (/patient/)
+- 환자정보 보기 (/patient/환자id)
+- 환자정보 이름으로 조회 (/patient/환자이름) - 복수 환자 확인 가능
+- 환자정보 수정 (/patient/환자id)
+- 환자정보 삭제 (/patient/환자id)
 ---
 
 ## 매출 CRUD

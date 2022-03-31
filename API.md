@@ -1,54 +1,59 @@
 ## 환자정보 CRUD
 
-- 환자등록 (/patient/)
+- [ ] 환자등록 (/patient/)
   -> pId 중복 체크, 
      lastVisit은 등록 날짜로 기본 설정, income에서 환자 재방문 시 lastVisit 변경
-- 환자정보 보기 (/patient/환자id)
-- 환자정보 이름으로 조회 (/patient/환자이름) - 복수 환자 확인 가능
-- 환자정보 수정 (/patient/환자id)
-- 환자정보 삭제 (/patient/환자id)
+- [ ] 환자정보 보기 (/patient/환자id)
+- [ ] 환자정보 이름으로 조회 (/patient/환자이름) - 복수 환자 확인 가능
+- [ ] 환자정보 수정 (/patient/환자id)
+- [ ] 환자정보 삭제 (/patient/환자id)
 ---
 
 ## 매출 CRUD
 
-- 매출 등록 (/income/)
+- [ ] 매출 등록 (/income/)
 - 매출 보기 
-  - 일별 (/income/day/해당날짜)
-  - 월별 (/income/month/해당월)
-  - 년별 (/income/year/해당년)
-- 매출 수정 (/income/day/해당날짜)
-- 매출 삭제 (/income/day/해당날짜)
+  - [ ] 일별 (/income/day/해당날짜)
+  - [ ] 월별 (/income/month/해당월)
+  - [ ] 년별 (/income/year/해당년)
+  - [ ] 기간별 (/income/???)
+  - [ ] 환자별 (/income/patient/{id})
+
+- [ ] 매출 수정 (/income/day/해당날짜)
+- [ ] 매출 삭제 (/income/day/해당날짜)
 
 ---
 
 ## 거래처 CRUD
 
-- 거래처 등록 (/vendor/)
+- [ ] 거래처 등록 (/vendor/)
 - 거래처 보기 
-  - 한개  (/vendor/거래처아이디)
-  - 전부  (/vendor/)
-- 거래처 수정 (/vendor/거래처아이디)
-- 거래처 삭제 (/vendor/거래처아이디)
+  - [ ] 한개  (/vendor/거래처아이디)
+  - [ ] 전부  (/vendor/)
+- [ ] 거래처 수정 (/vendor/거래처아이디)
+- [ ] 거래처 삭제 (/vendor/거래처아이디)
 
 ---
 
 ## 매입 CURD
 
-- 매입 추가 (/outcome/)
+- [ ] 매입 추가 (/outcome/)
 - 매입 보기
-  - 일별 (/outcome/day/해당날짜)
-  - 월별 (/outcome/month/해당월)
-  - 년별 (/outcome/year/해당년도)
-- 매입 수정 (/outcome/day/해당날짜)
-- 매입 삭제 (/outcome/day/해당날짜)
+  - [ ] 일별 (/outcome/day/해당날짜)
+  - [ ] 월별 (/outcome/month/해당월)
+  - [ ] 년별 (/outcome/year/해당년도)
+  - [ ] 기간별 (/outcome/???)
+  - [ ] 거래처별 (/outcome/vendor/{id})
+- [ ] 매입 수정 (/outcome/day/해당날짜)
+- [ ] 매입 삭제 (/outcome/day/해당날짜)
 
 ---
 
 ## 재고 CRUD
 
-- 재고 추가(/stock/)
+- [ ] 재고 추가(/stock/)
 - 재고 보기
-  - 한 품목 (/stock/재고id)
-  - 전체 재고 (/stock/)
-- 재고 수정 (/stock/재고id)
-- 재고 삭제 (/stock/재고id)
+  - [ ] 한 품목 (/stock/재고id)
+  - [ ] 전체 재고 (/stock/)
+- [ ] 재고 수정 (/stock/재고id)
+- [ ] 재고 삭제 (/stock/재고id)

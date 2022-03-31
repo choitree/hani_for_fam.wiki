@@ -16,14 +16,15 @@
 
 - [x] 매출 등록 (/income/{patientId})
 - 매출 조회
+  - [ ] 건별 (/income/{incomeId})
   - [ ] 일별 (/income/day/해당날짜)
   - [ ] 월별 (/income/month/해당월)
   - [ ] 년별 (/income/year/해당년)
   - [ ] 기간별 (/income/???)
   - [ ] 환자별 (/income/patient/{id})
 
-- [ ] 매출 수정 (/income/day/해당날짜)
-- [ ] 매출 삭제 (/income/day/해당날짜)
+- [ ] 매출 수정 (/income/{incomeId})
+- [ ] 매출 삭제 (/income/{incomeId})
 
 ---
 

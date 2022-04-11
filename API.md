@@ -1,9 +1,9 @@
 ## 환자정보 CRUD
 
 - [x] 환자등록 (/patient/)
-  -> [ ] pId 중복 체크, 
-     [ ] firstVisit은 등록 날짜로 기본 설정, 
-     [x] income에서 환자 재방문 시 lastVisit 변경
+  - [ ] chartId 중복 체크, 
+  - [ ] firstVisit은 등록 날짜로 기본 설정, 
+  - [x] income에서 환자 재방문 시 lastVisit 변경
 - 환자정보 조회
   - [ ] 환자정보 1명 조회 (/patient/{patientId})
   - [ ] 환자정보 이름으로 조회 (/patient/환자이름) - 복수 환자 확인 가능
@@ -23,7 +23,9 @@
   - [ ] 기간별 (/income/???)
   - [ ] 환자별 (/income/patient/{id})
 
-- [ ] 매출 수정 (/income/{incomeId})
+- 매출 수정 
+  - [ ] 매출 내용 수정(/income/{incomeId}/info)
+  - [ ] 매출 환자 수정(/income/{incomeId}/patient)
 - [ ] 매출 삭제 (/income/{incomeId})
 
 ---

@@ -1,8 +1,8 @@
 ## 환자정보 CRUD
 
 - [x] 환자등록 (/patient/)
-  - [ ] chartId 중복 체크, 
-  - [ ] firstVisit은 등록 날짜로 기본 설정, 
+  - [x] chartId 중복 체크(unique로 설정) 
+  - [x] lastVisit은 등록 날짜로 기본 설정, firstVisit은 값이 있으면 그 값으로, 없으면 등록 날짜로 받기 
   - [x] income에서 환자 재방문 시 lastVisit 변경
 - 환자정보 조회
   - [x] 환자정보 1명 조회 (/patient/{patientId})

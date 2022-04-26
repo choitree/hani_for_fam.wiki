@@ -73,7 +73,7 @@
 - 예약 조회
   - [ ] 예약 1건 조회 (/booking/{bookingId})
   - [ ] 예약자별 조회 (/booking/patient/{patientId})
-  - [ ] 예약일별 조회 (booking/day?date=20220426)
+  - [ ] 예약일별 조회 (booking/day/2022-04-26)
   - [ ] 예약 주별 조회 (booking/week?startDate=20220425&endDate=20220430)
 - [ ] 예약 수정 (/booking/{bookingId})
 - [ ] 예약 삭제 (/booking/{bookingId})

@@ -43,7 +43,7 @@
 
 ## 매입 CURD
 
-- [ ] 매입 추가 (/outcome/)
+- [ ] 매입 추가 (/outcome/{vendorId})
 - 매입 조회
   - [ ] 건별 (/outcome/{outcomeId})
   - [ ] 일별 (/outcome/day/2022-04-01)
@@ -58,7 +58,7 @@
 
 ## 재고 CRUD
 
-- [ ] 재고 추가(/stock/)
+- [ ] 재고 추가(/stock/{outcomeId})
 - 재고 조회
   - [ ] 한 품목 (/stock/{stockId})
   - [ ] 전체 재고 (/stock/)

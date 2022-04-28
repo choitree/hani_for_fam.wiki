@@ -8,7 +8,7 @@
   - [x] 환자정보 1명 조회 (/patient/{patientId})
   - [x] 환자정보 이름으로 조회 (/patient?name=임꺽정) - 복수 환자 확인 가능
   - [x] 환자정보 전체 조회
-- [x] 환자정보 수정 (/patient/{patientId})
+- 환자정보 수정 (/patient/{patientId})
 - [x] 환자정보 삭제 (/patient/{patientId})
 ---
 
@@ -51,7 +51,9 @@
   - [ ] 년별 (/outcome/year/2022)
   - [ ] 기간별 (/outcome//period?startDate=2022-01-01&endDate=2022-03-01)
   - [ ] 거래처별 (/outcome/vendor/{id})
-- [ ] 매입 수정 (/outcome/{outcomeId})
+- 매입 수정 
+  - [ ] 매입 세부정보 수정 (/outcome/{outcomeId}/info)
+  - [ ] 매입 거래처 수정 (/outcome/{outcomeId}/vendor)
 - [ ] 매입 삭제 (/outcome/{outcomeId})
 
 ---
